@@ -20,3 +20,4 @@ A beautiful Lord Shiva particle animation created using Python and Pygame.
 
 ## Developer
 Hema Nandini
+A short demo video of the Shiva Particle Animation is available in the repository
